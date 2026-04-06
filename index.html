@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数独游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>数独游戏</h1>
+        <div class="controls">
+            <div class="difficulty">
+                <label for="difficulty">难度：</label>
+                <select id="difficulty">
+                    <option value="easy">基础</option>
+                    <option value="medium" selected>简单</option>
+                    <option value="hard">进阶</option>
+                    <option value="expert">困难</option>
+                </select>
+            </div>
+            <div class="time">
+                <span id="timeDisplay">00:00</span>
+            </div>
+            <div class="buttons">
+                <button id="newGame">新游戏</button>
+                <button id="pause">暂停</button>
+                <button id="restart">重新开始</button>
+                <button id="check">检查</button>
+                <button id="solve">求解</button>
+            </div>
+        </div>
+        <div class="sudoku-grid">
+            <table id="sudokuTable">
+                <!-- 数独网格将通过JavaScript生成 -->
+            </table>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
